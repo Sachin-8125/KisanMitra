@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "farm-landscape",
+      "description": "A beautiful landscape of a farm at sunrise.",
+      "imageUrl": "https://picsum.photos/seed/farm/300/200",
+      "imageHint": "farm landscape"
+    },
+    {
+      "id": "wheat",
+      "description": "A field of golden wheat.",
+      "imageUrl": "https://picsum.photos/seed/wheat/400/300",
+      "imageHint": "wheat"
+    },
+    {
+      "id": "rice",
+      "description": "A paddy field with rice plants.",
+      "imageUrl": "https://picsum.photos/seed/rice/400/300",
+      "imageHint": "rice"
+    },
+    {
+      "id": "tomatoes",
+      "description": "Ripe red tomatoes on the vine.",
+      "imageUrl": "https://picsum.photos/seed/tomatoes/400/300",
+      "imageHint": "tomatoes"
+    },
+    {
+      "id": "potatoes",
+      "description": "A pile of freshly harvested potatoes.",
+      "imageUrl": "https://picsum.photos/seed/potatoes/400/300",
+      "imageHint": "potatoes"
+    },
+    {
+      "id": "sugarcane",
+      "description": "A field of tall sugarcane stalks.",
+      "imageUrl": "https://picsum.photos/seed/sugarcane/400/300",
+      "imageHint": "sugarcane"
+    },
+    {
+      "id": "cotton",
+      "description": "A cotton plant with open bolls.",
+      "imageUrl": "https://picsum.photos/seed/cotton/400/300",
+      "imageHint": "cotton"
+    }
+  ]
+}
